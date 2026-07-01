@@ -72,7 +72,7 @@ export const ceremonyTimeline: TimelineItem[] = [
   },
   {
     time: "Afterwards",
-    title: "Lunch Follows",
-    detail: "Stay and dine with us at Susheela A/c. Convention Hall."
+    title: "Lunch and Reception Follows",
+    detail: "Stay back to dine with us and join the couple's reception celebrations."
   }
 ];
